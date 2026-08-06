@@ -19,6 +19,7 @@ import {
   type ChannelDetail,
   type ChannelSearchItem,
 } from '../lib/youtubeApi';
+import { APP_COPY } from '../brand/copy';
 
 type LoadState = 'idle' | 'searching' | 'loading' | 'done' | 'error';
 
@@ -155,10 +156,10 @@ export function ChannelLookup() {
   return (
     <div className="panel">
       <Top
-        title={<Top.TitleParagraph size={22}>유튜버 예상 수익</Top.TitleParagraph>}
+        title={<Top.TitleParagraph size={22}>{APP_COPY.displayName}</Top.TitleParagraph>}
         subtitleBottom={
           <Top.SubtitleParagraph size={15} color="#4E5968">
-            채널을 고르면 최근 영상 기준으로 월 광고 수익을 추정해요
+            {APP_COPY.subtitle}
           </Top.SubtitleParagraph>
         }
       />
